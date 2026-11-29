@@ -1,0 +1,143 @@
+/* Algemeen */
+body {
+    width: 95%;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Top */
+.top {
+    position: relative;
+    height: 200px;
+    background-image: url("../../images/bgsky3.jpg");
+    text-align: center;
+    color: darkblue;
+}
+
+.top-title {
+    margin: 0;
+    font-size: 300%;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.top-subtitle {
+    margin: 60px 0 0 0;
+    font-size: 240%;
+    font-weight: bold;
+}
+
+.top-plane {
+    position: absolute;
+    right: 250px;
+    bottom: 60px;
+    z-index: 1;
+}
+
+/* News */
+.news {
+    float: right;
+    width: 25%;
+    box-sizing: border-box;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+    color: #666666;
+    font-size: 90%;
+}
+
+.news-title {
+    margin: 20px 0 0 0;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    font-size: 120%;
+}
+
+.news-text {
+    margin: 10px;
+}
+
+/* Main */
+.content {
+    float: left;
+    width: 75%;
+    box-sizing: border-box;
+    padding-right: 10px;
+}
+
+.introduction {
+    overflow: hidden;
+    background-color: white;
+    color: black;
+}
+
+.introduction-logo {
+    float: left;
+    margin: 20px;
+}
+
+.introduction-text {
+    margin: 20px 30px 20px 0;
+    overflow: hidden;
+    text-align: justify;
+    font-size: 90%;
+}
+
+.highlight {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.gallery {
+    overflow: hidden;
+    padding-bottom: 20px;
+    background-color: #999999;
+}
+
+.photo {
+    float: left;
+    margin: 20px 0 0 20px;
+    padding: 10px;
+    background-color: white;
+    border: 1px dotted #999999;
+}
+
+.photo img {
+    display: block;
+    width: 180px;
+    height: 180px;
+}
+
+/* Bottom */
+.bottom {
+    clear: both;
+    overflow: hidden;
+    background-color: #666666;
+    color: white;
+    line-height: 2em;
+}
+
+.bottom-block {
+    float: left;
+    margin-left: 120px;
+}
+
+.bottom a {
+    color: white;
+}
+
+.bottom a:hover {
+    color: red;
+}
+
+/* Copyright */
+.copyright {
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+
+.copyright p {
+    margin: 0;
+}
