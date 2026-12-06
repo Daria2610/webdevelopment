@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Homepage van Daria Elisabeta Tasnadi</title>
+    <!-- Bootstrap CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- Eigen style -->
+    <link rel="stylesheet" href="styles/homepage.css">
+</head>
+<body>
+
+<header>
+    <h1>Daria Elisabeta Tasnadi</h1>
+    <!-- Navigatie: onder 768px klapt het menu dicht tot een hamburgerknop -->
+    <nav class="navbar navbar-expand-md">
+        <div class="container-fluid">
+            <button class="navbar-toggler mx-auto" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Menu openen">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#over-mij">Over mij</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobbys">Hobby's</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#interesses">Interesses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#prognose">Prognose</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#vrienden">Vrienden</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="container">
+    <!-- Over mij: tekst en foto naast elkaar vanaf tablet, onder elkaar op mobile -->
+    <section id="over-mij">
+        <h2>Over mij</h2>
+        <div class="row align-items-center">
+            <div class="col-12 col-md-8">
+                <p>
+                    Volledige naam: Daria Elisabeta Tasnadi<br>
+                    Adres: Koffiestraat 777, 8900 Kortrijk<br>
+                    Telefoonnummer: 0465 26 27 30<br>
+                    E-mailadres: <a href="mailto:daria.tasnadielisabeta@student.vives.be">daria.tasnadielisabeta@student.vives.be</a>
+                </p>
+            </div>
+            <div class="col-12 col-md-4 text-center">
+                <figure>
+                    <img src="../images/me.jpg" alt="Foto van Daria" class="img-fluid profielfoto">
+                    <figcaption>Dit ben ik</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobby's: 1 kaart op mobile, 2 op tablet, 3 op desktop -->
+    <section id="hobbys">
+        <h2>Mijn hobby's</h2>
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100">
+                    <figure>
+                        <a href="https://sallysbakingaddiction.com/easy-cinnamon-rolls-from-scratch/" target="_blank" rel="noopener noreferrer">
+                            <img src="../images/baking.jpg" alt="Zelfgebakken cinnamon rolls" class="card-img-top">
+                        </a>
+                        <figcaption>Klik op de foto voor mijn favoriete baksite</figcaption>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Bakken</h3>
+                        <p class="card-text">Ik bak graag taarten en cupcakes, het liefst met verrassende smaakcombinaties.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100">
+                    <figure>
+                        <a href="https://www.nationalgeographic.com/photography/" target="_blank" rel="noopener noreferrer">
+                            <img src="../images/fotografie.jpg" alt="Foto van de kathedraal van Toscane" class="card-img-top">
+                        </a>
+                        <figcaption>Klik op de foto voor mijn inspiratiebron</figcaption>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Fotografie</h3>
+                        <p class="card-text">Met mijn camera leg ik graag de bijzondere momenten en ontmoetingen van mijn reizen vast.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100">
+                    <figure>
+                        <a href="https://www.strava.com" target="_blank" rel="noopener noreferrer">
+                            <img src="../images/running.jpg" alt="Meisje in sportoutfit" class="card-img-top">
+                        </a>
+                        <figcaption>Klik op de foto om mijn looproutes te bekijken</figcaption>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Lopen</h3>
+                        <p class="card-text">Enkele keren per week ga ik lopen, met als doel ooit een halve marathon te lopen.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interesses: zelfde opbouw als de hobby's -->
+    <section id="interesses">
+        <h2>Mijn interesses</h2>
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100">
+                    <figure>
+                        <a href="https://www.sephora.com" target="_blank" rel="noopener noreferrer">
+                            <img src="../images/sephora.jpg" alt="Sephora-winkel" class="card-img-top">
+                        </a>
+                        <figcaption>Klik op de foto voor mijn favoriete winkel</figcaption>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Makeup</h3>
+                        <p class="card-text">Ik volg graag de nieuwste make-uptrends en producten.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100">
+                    <figure>
+                        <a href="https://www.vogue.com" target="_blank" rel="noopener noreferrer">
+                            <img src="../images/vogue.jpg" alt="Covers van Vogue magazine" class="card-img-top">
+                        </a>
+                        <figcaption>Klik op de foto voor mijn favoriete modetijdschrift</figcaption>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Fashion</h3>
+                        <p class="card-text">Mode-inspiratie haal ik het liefst uit magazines en modeshows.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100">
+                    <figure>
+                        <a href="https://www.imdb.com/title/tt1411697/" target="_blank" rel="noopener noreferrer">
+                            <img src="../images/film.jpg" alt="Filmposter van The Hangover" class="card-img-top">
+                        </a>
+                        <figcaption>Klik op de poster voor meer info op IMDb</figcaption>
+                    </figure>
+                    <div class="card-body">
+                        <h3 class="card-title">Films kijken</h3>
+                        <p class="card-text">Mijn favoriete film is The Hangover.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prognose: table-responsive laat enkel de tabel scrollen op een smal scherm -->
+    <section id="prognose">
+        <h2>Prognose</h2>
+        <div class="table-responsive">
+            <table class="table">
+                <caption>Voorspelde punten voor drie vakken</caption>
+                <thead>
+                <tr>
+                    <th>Naam</th>
+                    <th>Web Development</th>
+                    <th>Computer Systems</th>
+                    <th>Fundamentals of programming</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr><td>Daria</td><td>16</td><td>15</td><td>17</td></tr>
+                <tr><td>Cara</td><td>14</td><td>13</td><td>15</td></tr>
+                <tr><td>Evelien</td><td>17</td><td>16</td><td>18</td></tr>
+                <tr><td>Milan</td><td>15</td><td>14</td><td>16</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="vrienden">
+        <h2>Vrienden</h2>
+        <div class="table-responsive">
+            <table class="table vrienden">
+                <thead>
+                <tr>
+                    <th>Voornaam</th>
+                    <th>Familienaam</th>
+                    <th>Postcode</th>
+                    <th>Woonplaats</th>
+                    <th>Geboortedatum</th>
+                    <th>E-mail</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Emma</td><td>Peeters</td><td>8900</td><td>Ieper</td>
+                    <td>12/03/2007</td><td>emma.peeters@example.com</td>
+                </tr>
+                <tr class="alt">
+                    <td>Lucas</td><td>Janssens</td><td>8500</td><td>Kortrijk</td>
+                    <td class="onbekend">onbekend</td><td>lucas.janssens@example.com</td>
+                </tr>
+                <tr>
+                    <td>Noor</td><td>Maes</td><td>8800</td><td>Roeselare</td>
+                    <td class="onbekend">onbekend</td><td>noor.maes@example.com</td>
+                </tr>
+                <tr class="alt">
+                    <td>Milan</td><td>Willems</td><td>8970</td><td>Poperinge</td>
+                    <td>30/11/2006</td><td>milan.willems@example.com</td>
+                </tr>
+                <tr>
+                    <td>Lotte</td><td>Claes</td><td>8000</td><td>Brugge</td>
+                    <td>05/07/2007</td><td>lotte.claes@example.com</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Daria Elisabeta Tasnadi</p>
+</footer>
+
+<!-- Bootstrap JavaScript: nodig voor het hamburgermenu -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
