@@ -1,0 +1,76 @@
+/* ===== Mobile first: kleiner dan 760px -> 2 kolommen, volgorde 9 2 / 4 5 / 7 8 / 3 ===== */
+body > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "item9 item2"
+        "item4 item5"
+        "item7 item8"
+        "item3 item3";
+    gap: 20px;
+}
+
+/* items */
+div div {
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 3em;
+}
+
+/* specific item styles */
+
+.item-1 {
+    background: #b03532;
+    grid-area: item1;
+    display: none;          /* niet zichtbaar op een klein scherm */
+}
+.item-2 {
+    background: #33a8a5;
+    grid-area: item2;
+}
+.item-3 {
+    background: #30997a;
+    grid-area: item3;
+}
+.item-4 {
+    background: #6a478f;
+    grid-area: item4;
+}
+.item-5 {
+    background: #da6f2b;
+    grid-area: item5;
+}
+.item-6 {
+    background: #3d8bb1;
+    grid-area: item6;
+    display: none;          /* niet zichtbaar op een klein scherm */
+}
+.item-7 {
+    background: #e03f3f;
+    grid-area: item7;
+}
+.item-8 {
+    background: #59a627;
+    grid-area: item8;
+}
+.item-9 {
+    background: #4464a1;
+    grid-area: item9;
+}
+
+/* ===== Vanaf 760px: matrix van 3 x 3, middelste kolom dubbel zo breed ===== */
+@media screen and (min-width: 760px) {
+    body > div {
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-areas:
+            "item1 item2 item3"
+            "item4 item5 item6"
+            "item7 item8 item9";
+    }
+
+    .item-1,
+    .item-6 {
+        display: block;     /* op een groot scherm weer zichtbaar */
+    }
+}
