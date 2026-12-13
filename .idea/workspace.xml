@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="94715ed4-dc36-438a-b5c3-67725b4c5187" name="Changes" comment="labo 10">
+    <list default="true" id="94715ed4-dc36-438a-b5c3-67725b4c5187" name="Changes" comment="labo 10 juiste versie">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/labo_10/lijstOefLabo_10.html" beforeDir="false" afterPath="$PROJECT_DIR$/labo_10/lijstOefLabo_10.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,8 +15,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -52,66 +50,73 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;JavaScript Debug.airbus.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.contactinformatie.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.homepage.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.kalender.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lijstOefLabo_2.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lijstOefLabo_3.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lijstOefLabo_4.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lijstOefLabo_5.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lijstOefLabo_6.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lijstOefLabo_7.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lijstOefLabo_8.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lijstOefLabo_9.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lorem.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.lorem_2.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.loungestart.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.natureBlog.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.oef_1.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.oef_2.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.oef_3.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.oef_4.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opdracht_10.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opdracht_2.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opdracht_3.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opdracht_4.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opdracht_5.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opdracht_6.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opdracht_8.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opdrachtenLabo_2.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.opleidingsaanbod.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.personalHomePage_2.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.personalHomepage.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.positioneringImages.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.valkuilen.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.voorbeeld headings.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.voorbeeld3.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.voorbeeld4.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.voorbeeldHeadings.html.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/daria/OneDrive/Documents/GitHub/webdevelopment/labo_10/images&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;database.data.views.appearance&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.airbus.html.executor": "Run",
+    "JavaScript Debug.contactinformatie.html.executor": "Run",
+    "JavaScript Debug.exercise1.html.executor": "Run",
+    "JavaScript Debug.exercise2.html.executor": "Run",
+    "JavaScript Debug.exercise3.html.executor": "Run",
+    "JavaScript Debug.exercise4.html.executor": "Run",
+    "JavaScript Debug.exercise5.html.executor": "Run",
+    "JavaScript Debug.exercise6.html.executor": "Run",
+    "JavaScript Debug.homepage.html.executor": "Run",
+    "JavaScript Debug.index.html.executor": "Run",
+    "JavaScript Debug.kalender.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_11.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_2.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_3.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_4.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_5.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_6.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_7.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_8.html.executor": "Run",
+    "JavaScript Debug.lijstOefLabo_9.html.executor": "Run",
+    "JavaScript Debug.lorem.html.executor": "Run",
+    "JavaScript Debug.lorem_2.html.executor": "Run",
+    "JavaScript Debug.loungestart.html.executor": "Run",
+    "JavaScript Debug.natureBlog.html.executor": "Run",
+    "JavaScript Debug.oef_1.html.executor": "Run",
+    "JavaScript Debug.oef_2.html.executor": "Run",
+    "JavaScript Debug.oef_3.html.executor": "Run",
+    "JavaScript Debug.oef_4.html.executor": "Run",
+    "JavaScript Debug.opdracht_10.html.executor": "Run",
+    "JavaScript Debug.opdracht_2.html.executor": "Run",
+    "JavaScript Debug.opdracht_3.html.executor": "Run",
+    "JavaScript Debug.opdracht_4.html.executor": "Run",
+    "JavaScript Debug.opdracht_5.html.executor": "Run",
+    "JavaScript Debug.opdracht_6.html.executor": "Run",
+    "JavaScript Debug.opdracht_8.html.executor": "Run",
+    "JavaScript Debug.opdrachtenLabo_2.html.executor": "Run",
+    "JavaScript Debug.opleidingsaanbod.html.executor": "Run",
+    "JavaScript Debug.personalHomePage_2.html.executor": "Run",
+    "JavaScript Debug.personalHomepage.html.executor": "Run",
+    "JavaScript Debug.positioneringImages.html.executor": "Run",
+    "JavaScript Debug.valkuilen.html.executor": "Run",
+    "JavaScript Debug.voorbeeld headings.html.executor": "Run",
+    "JavaScript Debug.voorbeeld3.html.executor": "Run",
+    "JavaScript Debug.voorbeeld4.html.executor": "Run",
+    "JavaScript Debug.voorbeeldHeadings.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "C:/Users/daria/OneDrive/Documents/GitHub/webdevelopment/labo_10/images",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "database.data.views.appearance"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_10\images" />
@@ -121,11 +126,11 @@
       <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_3" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_11\opdrachten_L11" />
+      <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_11\opdrachten_L11\styles" />
       <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_10\images" />
       <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_10\opdrachten_L10\styles" />
       <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_9\images" />
-      <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_8\images" />
-      <recent name="C:\Users\daria\OneDrive\Documents\GitHub\webdevelopment\labo_8\opdrachten_L8" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -185,7 +190,12 @@
       <workItem from="1796395733194" duration="5000" />
       <workItem from="1796401860301" duration="2000" />
       <workItem from="1796557829225" duration="9956000" />
-      <workItem from="1796579402961" duration="307000" />
+      <workItem from="1796579402961" duration="376000" />
+      <workItem from="1796757695051" duration="4000" />
+      <workItem from="1796758113771" duration="2000" />
+      <workItem from="1796905273863" duration="1000" />
+      <workItem from="1796937605810" duration="2000" />
+      <workItem from="1797164251966" duration="5222000" />
     </task>
     <task id="LOCAL-00001" summary="labo 3 klaar">
       <option name="closed" value="true" />
@@ -299,7 +309,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796579440105</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="labo 10 juiste versie">
+      <option name="closed" value="true" />
+      <created>1796579722069</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1796579722069</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -316,6 +334,7 @@
     <MESSAGE value="labo 8" />
     <MESSAGE value="labo 9" />
     <MESSAGE value="labo 10" />
-    <option name="LAST_COMMIT_MESSAGE" value="labo 10" />
+    <MESSAGE value="labo 10 juiste versie" />
+    <option name="LAST_COMMIT_MESSAGE" value="labo 10 juiste versie" />
   </component>
 </project>
