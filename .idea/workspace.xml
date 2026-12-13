@@ -201,6 +201,7 @@
       <workItem from="1797170522244" duration="769000" />
       <workItem from="1797171305266" duration="12000" />
       <workItem from="1797171328792" duration="205000" />
+      <workItem from="1797171545853" duration="20000" />
     </task>
     <task id="LOCAL-00001" summary="labo 3 klaar">
       <option name="closed" value="true" />
@@ -338,7 +339,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797171348711</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="labo 11">
+      <option name="closed" value="true" />
+      <created>1797171557912</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1797171557912</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
