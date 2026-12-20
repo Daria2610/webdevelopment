@@ -1,0 +1,91 @@
+html {
+    background-color: #333;
+    font-family: helvetica;
+}
+
+* {
+    padding: 10px;
+}
+
+/* Algemene stijl (volgens style-guide.md)*/
+body {
+    margin: 5px;
+    font-size: 1em;
+    background-color: white;
+}
+
+header,
+footer {
+    background: #ddaa00;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+footer a {
+    color: #333;
+}
+
+/* Navigatie: links naast elkaar, even breed */
+nav {
+    display: flex;
+    background-color: #ccc;
+    padding: 5px 2px;
+}
+
+nav a {
+    flex: 1;
+    margin: 0 5px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: #ddaa00;
+    text-align: center;
+    text-decoration: none;
+    font-size: 0.7em;       /* kleine tekst op een smal scherm */
+}
+
+/* Main: mobile first -> kaarten onder elkaar */
+main {
+    display: flex;
+    flex-direction: column;
+    background-color: grey;
+}
+
+/* de kaarten (in de style guide "section") */
+main div {
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+    background-color: white;
+}
+
+main img {
+    padding: 0;
+    max-width: 100%;
+    height: auto;
+}
+
+main div a {
+    border: 1px solid #333;
+    color: #333;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Tweede versie: breder dan 700px -> kaarten naast elkaar */
+@media screen and (min-width: 701px) {
+    main {
+        flex-direction: row;
+    }
+
+    main div {
+        flex: 1;
+    }
+
+    nav a {
+        font-size: 1em;
+    }
+}
